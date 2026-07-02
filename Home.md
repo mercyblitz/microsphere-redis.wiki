@@ -4,7 +4,7 @@ Welcome to the **Microsphere Redis** wiki! This documentation is auto-generated 
 
 ## Project Information
 
-- **Current Version:** `0.2.7-SNAPSHOT`
+- **Current Version:** `0.2.9-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-redis](https://github.com/microsphere-projects/microsphere-redis)
@@ -116,7 +116,6 @@ Welcome to the **Microsphere Redis** wiki! This documentation is auto-generated 
 
 **`io.microsphere.redis.spring.event`**
 
-- 📦 [PropagatingRedisConfigurationPropertyChangedEventApplicationListener](io-microsphere-redis-spring-event-PropagatingRedisConfigurationPropertyChangedEventApplicationListener) - Class - Since 1.0.0
 - 📦 [RedisCommandEvent](io-microsphere-redis-spring-event-RedisCommandEvent) - Class - Since 1.0.0
 - 📦 [RedisConfigurationPropertyChangedEvent](io-microsphere-redis-spring-event-RedisConfigurationPropertyChangedEvent) - Class - Since 1.0.0
 - 📦 [RedisOperationEvent](io-microsphere-redis-spring-event-RedisOperationEvent) - Class - Since 1.0.0
@@ -163,6 +162,34 @@ Welcome to the **Microsphere Redis** wiki! This documentation is auto-generated 
 - 🔌 [RedisConstants](io-microsphere-redis-spring-util-RedisConstants) - Interface - Since 1.0.0
 - 📦 [RedisSpringUtils](io-microsphere-redis-spring-util-RedisSpringUtils) - Class - Since 1.0.0
 - 📦 [SpringRedisCommandUtils](io-microsphere-redis-spring-util-SpringRedisCommandUtils) - Class - Since 1.0.0
+
+### microsphere-redis-spring-boot
+
+**`io.microsphere.redis.spring.boot.autoconfigure.condition`**
+
+- 🏷️ [ConditionalOnRedisAvailable](io-microsphere-redis-spring-boot-autoconfigure-condition-ConditionalOnRedisAvailable) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnRedisEnabled](io-microsphere-redis-spring-boot-autoconfigure-condition-ConditionalOnRedisEnabled) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnRedisInterceptorEnabled](io-microsphere-redis-spring-boot-autoconfigure-condition-ConditionalOnRedisInterceptorEnabled) - Annotation - Since 1.0.0
+
+### microsphere-redis-spring-cloud
+
+**`io.microsphere.redis.spring.cloud.autoconfigure`**
+
+- 📦 [RedisCloudAutoConfiguration](io-microsphere-redis-spring-cloud-autoconfigure-RedisCloudAutoConfiguration) - Class - Since 1.0.0
+
+**`io.microsphere.redis.spring.cloud.event`**
+
+- 📦 [PropagatingRedisConfigurationPropertyChangedEventApplicationListener](io-microsphere-redis-spring-cloud-event-PropagatingRedisConfigurationPropertyChangedEventApplicationListener) - Class - Since 1.0.0
+
+### microsphere-redis-spring-test
+
+**`io.microsphere.redis.spring.test`**
+
+- 📦 [AbstractRedisTest](io-microsphere-redis-spring-test-AbstractRedisTest) - Class - Since 1.0.0
+
+**`io.microsphere.redis.spring.test.config`**
+
+- 📦 [RedisConfig](io-microsphere-redis-spring-test-config-RedisConfig) - Class - Since 1.0.0
 
 ## Quick Links
 
