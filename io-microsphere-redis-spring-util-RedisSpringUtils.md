@@ -41,7 +41,7 @@ public abstract class RedisSpringUtils implements Utils
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.9-SNAPSHOT`
+- **Current Project Version:** `0.2.11-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -101,6 +101,7 @@ import io.microsphere.redis.spring.util.RedisSpringUtils;
 | `getApplicationName` | Get the application name from the `Environment` |
 | `isMicrosphereRedisEnabled` | Test Microsphere Redis enabled or not. |
 | `isMicrosphereRedisCommandEventExposed` | Test Microsphere Redis Command Event exposed or not. |
+| `isMicrosphereRedisInterceptorEnabled` | Test Microsphere Redis Interceptor enabled or not. |
 | `getWrappedRedisTemplateBeanNames` | Get the wrapped RedisTemplate bean names from the Spring container. |
 | `findRedisTemplateBeanNames` | Find the `RedisTemplate` bean |
 | `findRedisConnectionFactoryBeanNames` | Find the bean names from the `BeanDefinition` of `RedisConnectionFactory` |
